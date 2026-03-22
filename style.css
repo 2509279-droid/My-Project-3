@@ -1,0 +1,53 @@
+/* General page styling */
+body {
+    background-color: #f4f6f8; /* official light grey */
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 40px;
+    line-height: 1.6;
+}
+
+/* Main title */
+h1 {
+    color: green;
+    text-align: center;
+}
+
+/* Section titles */
+h2 {
+    color: green;
+    border-bottom: 2px solid green;
+    padding-bottom: 5px;
+}
+
+/* Subtitles */
+h3 {
+    color: orange;
+}
+
+/* Paragraph styling */
+p {
+    font-size: 16px;
+    color: #333333;
+}
+
+/* Navigation links */
+a {
+    text-decoration: none;
+    color: #003366;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+a:hover {
+    color: orange;
+}
+
+/* Horizontal line styling */
+hr {
+    border: 1px solid #cccccc;
+}
+
+/* Footer text */
+b {
+    color: #003366;
+}
